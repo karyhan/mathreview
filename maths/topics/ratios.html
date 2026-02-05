@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratio and Proportion - Cambridge Math Reviewer</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/topic-detail.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                    </svg>
+                    <span>Math Reviewer</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M11 19l-7-7 7-7M18 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+            </div>
+            <nav class="nav">
+                <a class="nav-item" href="../index.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-item" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    <span>Topics</span>
+                </a>
+                <a class="nav-item" href="../quiz.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>Quiz</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="topic-detail-header">
+                <a class="back-btn" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 19l-7-7 7-7"/>
+                    </svg>
+                    Back to Topics
+                </a>
+                <div class="topic-breadcrumb">
+                    <a href="../topics.html" class="category">Number</a>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                    <span>Ratio and Proportion</span>
+                </div>
+            </div>
+
+            <div class="topic-detail-content">
+                <div class="topic-overview-card card">
+                    <h1>Ratio and Proportion</h1>
+                    <div class="topic-meta">
+                        <span class="topic-level foundation">Foundation</span>
+                    </div>
+                    <p class="description">Learn to compare quantities and share amounts using ratios. Master simplifying ratios, dividing in a given ratio, and solving proportion problems for maps, recipes, and scale models.</p>
+                </div>
+
+                <div class="learning-modules">
+                    <!-- Module 1: Understanding Ratios -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>1. Understanding Ratios</h3>
+                            <span class="module-time">~5 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">A ratio compares two or more quantities. It shows the <strong>relative size</strong> of quantities, not their actual values.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">a : b</div>
+                                <div class="formula-description">Read as "a to b" - compares quantity a to quantity b</div>
+                            </div>
+
+                            <div class="ratio-visualizer">
+                                <h4>Visualizing Ratios:</h4>
+                                <div class="ratio-display" id="ratio-display">
+                                    <div class="ratio-circles">
+                                        <div class="ratio-group">
+                                            <div class="ratio-circle-group" id="ratio-group-a"></div>
+                                            <span class="ratio-label">Group A</span>
+                                        </div>
+                                        <div class="ratio-group">
+                                            <div class="ratio-circle-group" id="ratio-group-b"></div>
+                                            <span class="ratio-label">Group B</span>
+                                        </div>
+                                    </div>
+                                    <div class="ratio-result" id="ratio-result">Ratio = 3 : 2</div>
+                                </div>
+                                <div class="ratio-controls">
+                                    <label>Group A: <input type="number" id="ratio-a" value="3" min="1" max="10" onchange="ratiosApp.updateRatio()"></label>
+                                    <label>Group B: <input type="number" id="ratio-b" value="2" min="1" max="10" onchange="ratiosApp.updateRatio()"></label>
+                                </div>
+                            </div>
+
+                            <div class="key-points-box">
+                                <h4>Key Points:</h4>
+                                <ul class="key-points">
+                                    <li>Ratios should be in their <strong>simplest form</strong> (like fractions)</li>
+                                    <li>Ratios have <strong>no units</strong> - both quantities must be in the same units</li>
+                                    <li>The order matters: 2:3 is NOT the same as 3:2</li>
+                                    <li>Ratios can compare more than 2 quantities (e.g., 2:3:5)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 2: Simplifying Ratios -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>2. Simplifying Ratios</h3>
+                            <span class="module-time">~6 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Simplify ratios by dividing both parts by their <strong>highest common factor (HCF)</strong>.</p>
+
+                            <div class="rules-section">
+                                <h4>Examples:</h4>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">📊</span>
+                                        <h5>Example 1</h5>
+                                    </div>
+                                    <p>Simplify 6 : 8</p>
+                                    <div class="rule-example">
+                                        <span class="math">HCF of 6 and 8 is 2</span><br>
+                                        <span class="math">6 ÷ 2 = 3</span><br>
+                                        <span class="math">8 ÷ 2 = 4</span><br>
+                                        <span class="math" style="color: var(--green);">Answer: 3 : 4</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">📊</span>
+                                        <h5>Example 2: Decimals</h5>
+                                    </div>
+                                    <p>Simplify 2.5 : 5</p>
+                                    <div class="rule-example">
+                                        <span class="math">Multiply by 10 to remove decimal</span><br>
+                                        <span class="math">25 : 50</span><br>
+                                        <span class="math">Divide by HCF (25)</span><br>
+                                        <span class="math" style="color: var(--green);">Answer: 1 : 2</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Practice:</h4>
+                                <div class="ratio-simplify-quiz">
+                                    <div class="quiz-card">
+                                        <span class="quiz-text">Simplify: 15 : 25</span>
+                                        <div class="quiz-options">
+                                            <button class="quiz-opt" onclick="ratiosApp.checkSimplify(this, false)">3 : 5</button>
+                                            <button class="quiz-opt" data-correct="true" onclick="ratiosApp.checkSimplify(this, true)">3 : 5</button>
+                                            <button class="quiz-opt" onclick="ratiosApp.checkSimplify(this, false)">5 : 3</button>
+                                            <button class="quiz-opt" onclick="ratiosApp.checkSimplify(this, false)">15 : 25</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 3: Sharing in a Ratio -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>3. Sharing in a Given Ratio</h3>
+                            <span class="module-time">~8 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">To divide an amount in a given ratio, add the parts to find the <strong>total parts</strong>, then divide the amount by this number.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">Share = (Part ÷ Total Parts) × Total Amount</div>
+                                <div class="formula-description">For ratio a : b, total parts = a + b</div>
+                            </div>
+
+                            <div class="equation-builder">
+                                <h4>Example: Share £50 in the ratio 2 : 3</h4>
+                                <div class="equation-step">
+                                    <span class="step-label">Step 1:</span>
+                                    <div class="equation">Total parts = 2 + 3 = <span class="highlight">5</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Step 2:</span>
+                                    <div class="equation">One part = £50 ÷ 5 = <span class="highlight">£10</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Step 3:</span>
+                                    <div class="equation">Person A: 2 × £10 = <span class="highlight">£20</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Step 4:</span>
+                                    <div class="equation">Person B: 3 × £10 = <span class="highlight">£30</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Check:</span>
+                                    <div class="equation">£20 + £30 = £50 ✓</div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Interactive Practice:</h4>
+                                <div class="sharing-calculator">
+                                    <div class="calc-inputs">
+                                        <label>Total Amount: £<input type="number" id="share-amount" value="100"></label>
+                                        <label>Ratio: <input type="number" id="share-a" value="3" style="width: 50px;"> : <input type="number" id="share-b" value="2" style="width: 50px;"></label>
+                                        <button class="btn btn-primary" onclick="ratiosApp.calculateShare()">Calculate</button>
+                                    </div>
+                                    <div class="calc-result" id="share-result"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 4: Proportion -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>4. Proportion</h3>
+                            <span class="module-time">~5 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Two quantities are in proportion if they change in the same ratio. We use this to solve problems involving scaling.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">a : b = c : d</div>
+                                <div class="formula-description">a is to b as c is to d (ad = bc)</div>
+                            </div>
+
+                            <div class="rules-section">
+                                <h4>Solving Proportion Problems:</h4>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">🧮</span>
+                                        <h5>Unitary Method</h5>
+                                    </div>
+                                    <p>Find the value of ONE unit first, then multiply</p>
+                                    <div class="rule-example">
+                                        <span class="math">5 pens cost £2. How much do 8 pens cost?</span><br>
+                                        <span class="math">1 pen = £2 ÷ 5 = £0.40</span><br>
+                                        <span class="math">8 pens = 8 × £0.40 = £3.20</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Practice:</h4>
+                                <div class="proportion-quiz">
+                                    <div class="quiz-card">
+                                        <span class="quiz-text">If 3 apples cost £1.20, how much do 7 apples cost?</span>
+                                        <div class="quiz-options">
+                                            <button class="quiz-opt" onclick="ratiosApp.checkProportion(this, false, '£2.40')">£2.40</button>
+                                            <button class="quiz-opt" data-correct="true" onclick="ratiosApp.checkProportion(this, true, '£2.80')">£2.80</button>
+                                            <button class="quiz-opt" onclick="ratiosApp.checkProportion(this, false, '£3.00')">£3.00</button>
+                                            <button class="quiz-opt" onclick="ratiosApp.checkProportion(this, false, '£3.60')">£3.60</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 5: Maps and Scale -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>5. Maps and Scale Drawings</h3>
+                            <span class="module-time">~6 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Scale drawings and maps use ratios to represent real distances. The scale is written as <strong>1 : n</strong> where 1 unit on the drawing = n units in real life.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">Scale = 1 : n</div>
+                                <div class="formula-description">1 cm on drawing = n cm in real life</div>
+                            </div>
+
+                            <div class="real-world-examples">
+                                <div class="example-card">
+                                    <div class="example-header">
+                                        <h5>🗺️ Map Reading</h5>
+                                        <span class="example-badge">Scales</span>
+                                    </div>
+                                    <p>On a map with scale 1:50000, the distance between two towns is 8cm. What is the real distance?</p>
+                                    <div class="solution-steps">
+                                        <span class="solution-title">Solution:</span>
+                                        <span class="math">Real distance = 8 × 50000 = 400000 cm</span>
+                                        <span class="math">= 4000 m = 4 km</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Scale Calculator:</h4>
+                                <div class="scale-calculator">
+                                    <div class="calc-inputs">
+                                        <label>Scale: 1 : <input type="number" id="scale-value" value="100" min="1"></label>
+                                        <label>Drawing distance: <input type="number" id="drawing-dist" value="5" min="0"> cm</label>
+                                        <button class="btn btn-primary" onclick="ratiosApp.calculateScale()">Calculate Real Distance</button>
+                                    </div>
+                                    <div class="calc-result" id="scale-result"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quiz Section -->
+                <div class="quiz-section card">
+                    <h2>Topic Quiz: Ratio and Proportion</h2>
+                    <div id="quiz-container">
+                        <div class="quiz-start">
+                            <p>Test your understanding with these practice questions!</p>
+                            <button class="btn btn-primary" onclick="ratiosApp.startQuiz()">Start Quiz</button>
+                        </div>
+                        <div class="quiz-active" id="quiz-active" style="display:none;"></div>
+                        <div class="quiz-results" id="quiz-results" style="display:none;"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../src/js/ratios.js"></script>
+    <script src="../src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equations - Cambridge Math Reviewer</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/topic-detail.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                    </svg>
+                    <span>Math Reviewer</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M11 19l-7-7 7-7M18 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+            </div>
+            <nav class="nav">
+                <a class="nav-item" href="../index.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-item" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    <span>Topics</span>
+                </a>
+                <a class="nav-item" href="../quiz.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>Quiz</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="topic-detail-header">
+                <a class="back-btn" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 19l-7-7 7-7"/>
+                    </svg>
+                    Back to Topics
+                </a>
+                <div class="topic-breadcrumb">
+                    <a href="../topics.html" class="category">Algebra</a>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                    <span>Equations</span>
+                </div>
+            </div>
+
+            <div class="topic-detail-content">
+                <!-- Topic Overview -->
+                <div class="topic-overview-card card">
+                    <h1>Equations</h1>
+                    <div class="topic-meta">
+                        <span class="topic-level foundation">Foundation</span>
+                    </div>
+                    <p class="description">Learn to solve linear and quadratic equations systematically. Master the balance method, use inverse operations, and apply equations to real-world problems involving unknown values.</p>
+                </div>
+
+                <!-- Interactive Learning Modules -->
+                <div class="learning-modules">
+                    <!-- Module 1: Understanding Equations -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>1. Understanding Equations</h3>
+                            <span class="module-time">~5 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <p class="intro-text">An equation is a mathematical statement that two expressions are <strong>equal</strong>. It contains an <strong>=</strong> sign and at least one <strong>unknown</strong> (usually represented by x).</p>
+
+                            <div class="balance-scale">
+                                <div class="scale-visual">
+                                    <div class="scale-left">
+                                        <span class="scale-expression">x + 3</span>
+                                        <div class="scale-pan"></div>
+                                    </div>
+                                    <div class="scale-center">=</div>
+                                    <div class="scale-right">
+                                        <span class="scale-expression">10</span>
+                                        <div class="scale-pan"></div>
+                                    </div>
+                                </div>
+                                <p class="scale-caption">An equation is like a balanced scale - both sides are equal!</p>
+                            </div>
+
+                            <div class="key-points-box">
+                                <h4>Key Rules:</h4>
+                                <ul class="key-points">
+                                    <li>Whatever you do to <strong>one side</strong>, you must do to the <strong>other</strong></li>
+                                    <li>Your goal is to <strong>isolate the variable</strong> (get x on its own)</li>
+                                    <li>Use <strong>inverse operations</strong> to undo operations</li>
+                                    <li>Always <strong>check your answer</strong> by substituting back</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 2: One-Step Equations -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>2. One-Step Equations</h3>
+                            <span class="module-time">~6 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <div class="rules-section">
+                                <h4>Inverse Operations:</h4>
+                                <div class="rules-grid">
+                                    <div class="rule-card">
+                                        <div class="rule-header">
+                                            <span class="rule-icon">➕</span>
+                                            <h5>Addition</h5>
+                                        </div>
+                                        <p><strong>Inverse:</strong> Subtract</p>
+                                        <div class="rule-example">
+                                            <span class="math">x + 5 = 12 → x = 12 - 5</span>
+                                        </div>
+                                    </div>
+                                    <div class="rule-card">
+                                        <div class="rule-header">
+                                            <span class="rule-icon">➖</span>
+                                            <h5>Subtraction</h5>
+                                        </div>
+                                        <p><strong>Inverse:</strong> Add</p>
+                                        <div class="rule-example">
+                                            <span class="math">x - 3 = 7 → x = 7 + 3</span>
+                                        </div>
+                                    </div>
+                                    <div class="rule-card">
+                                        <div class="rule-header">
+                                            <span class="rule-icon">✖️</span>
+                                            <h5>Multiplication</h5>
+                                        </div>
+                                        <p><strong>Inverse:</strong> Divide</p>
+                                        <div class="rule-example">
+                                            <span class="math">3x = 15 → x = 15 ÷ 3</span>
+                                        </div>
+                                    </div>
+                                    <div class="rule-card">
+                                        <div class="rule-header">
+                                            <span class="rule-icon">➗</span>
+                                            <h5>Division</h5>
+                                        </div>
+                                        <p><strong>Inverse:</strong> Multiply</p>
+                                        <div class="rule-example">
+                                            <span class="math">x ÷ 4 = 5 → x = 5 × 4</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Interactive Step-by-Step:</h4>
+                                <div class="step-problem">
+                                    <div class="problem-text">Solve: x + 7 = 15</div>
+                                    <div class="step-buttons">
+                                        <button class="step-btn" onclick="equationsApp.showStep1(1)">
+                                            <span class="step-num">1</span> Identify operation
+                                        </button>
+                                        <button class="step-btn" onclick="equationsApp.showStep1(2)">
+                                            <span class="step-num">2</span> Apply inverse
+                                        </button>
+                                        <button class="step-btn" onclick="equationsApp.showStep1(3)">
+                                            <span class="step-num">3</span> Calculate
+                                        </button>
+                                    </div>
+                                    <div class="step-explanation" id="step1-explanation"></div>
+                                    <div class="answer-section">
+                                        <input type="number" id="step1-answer" placeholder="x = ?">
+                                        <button class="btn btn-primary" onclick="equationsApp.checkStep1()">Check</button>
+                                        <span class="answer-feedback" id="step1-feedback"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 3: Two-Step Equations -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>3. Two-Step Equations</h3>
+                            <span class="module-time">~8 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <p class="intro-text">Two-step equations require two operations to solve. Follow the order: <strong>undo addition/subtraction first</strong>, then <strong>undo multiplication/division</strong>.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">General Form: ax + b = c</div>
+                                <div class="formula-description">Step 1: Subtract b from both sides<br>Step 2: Divide both sides by a</div>
+                            </div>
+
+                            <div class="equation-builder">
+                                <h4>Solving 3x + 4 = 19:</h4>
+                                <div class="equation-step">
+                                    <span class="step-label">Start:</span>
+                                    <div class="equation">3x + 4 = <span class="highlight">19</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Step 1:</span>
+                                    <div class="equation">3x = 19 - 4 = <span class="highlight">15</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Step 2:</span>
+                                    <div class="equation">x = 15 ÷ 3 = <span class="highlight">5</span></div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Practice Problem:</h4>
+                                <div class="step-problem">
+                                    <div class="problem-text">Solve: 2x - 5 = 11</div>
+                                    <div class="step-buttons">
+                                        <button class="step-btn" onclick="equationsApp.showStep2(1)">
+                                            <span class="step-num">1</span> Add 5 both sides
+                                        </button>
+                                        <button class="step-btn" onclick="equationsApp.showStep2(2)">
+                                            <span class="step-num">2</span> Divide by 2
+                                        </button>
+                                    </div>
+                                    <div class="step-explanation" id="step2-explanation"></div>
+                                    <div class="answer-section">
+                                        <input type="number" id="step2-answer" placeholder="x = ?">
+                                        <button class="btn btn-primary" onclick="equationsApp.checkStep2()">Check</button>
+                                        <span class="answer-feedback" id="step2-feedback"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 4: Equations with Brackets -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>4. Equations with Brackets</h3>
+                            <span class="module-time">~6 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <p class="intro-text">When an equation contains brackets, <strong>expand first</strong>, then solve as normal.</p>
+
+                            <div class="rules-section">
+                                <h4>Process:</h4>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">1️⃣</span>
+                                        <h5>Step 1: Expand</h5>
+                                    </div>
+                                    <p>Multiply the bracket by the term outside</p>
+                                    <div class="rule-example">
+                                        <span class="math">3(x + 2) = 3x + 6</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">2️⃣</span>
+                                        <h5>Step 2: Collect Like Terms</h5>
+                                    </div>
+                                    <p>Combine terms with x on one side, numbers on the other</p>
+                                    <div class="rule-example">
+                                        <span class="math">3x + 6 = x + 12 → 3x - x = 12 - 6</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">3️⃣</span>
+                                        <h5>Step 3: Solve</h5>
+                                    </div>
+                                    <p>Divide to find x</p>
+                                    <div class="rule-example">
+                                        <span class="math">2x = 6 → x = 3</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Interactive Practice:</h4>
+                                <div class="bracket-problem">
+                                    <div class="problem-text">Solve: 2(x + 3) = 14</div>
+                                    <div class="expansion-step">
+                                        <button class="btn btn-secondary" onclick="equationsApp.expandBracket()">Show Expansion</button>
+                                        <div id="bracket-result"></div>
+                                    </div>
+                                    <div class="answer-section">
+                                        <input type="number" id="bracket-answer" placeholder="x = ?">
+                                        <button class="btn btn-primary" onclick="equationsApp.checkBracket()">Check</button>
+                                        <span class="answer-feedback" id="bracket-feedback"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 5: Word Problems -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>5. Word Problems</h3>
+                            <span class="module-time">~8 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <p class="intro-text">Learn to translate word problems into algebraic equations.</p>
+
+                            <div class="word-problem-examples">
+                                <div class="example-card">
+                                    <div class="example-header">
+                                        <h5>📝 Problem 1</h5>
+                                        <span class="example-badge">Numbers</span>
+                                    </div>
+                                    <p class="problem-text">"I think of a number, add 7, and get 15. What is my number?"</p>
+                                    <div class="solution-steps">
+                                        <h6>Solution:</h6>
+                                        <ol>
+                                            <li>Let x = the unknown number</li>
+                                            <li>Write equation: <span class="math">x + 7 = 15</span></li>
+                                            <li>Solve: <span class="math">x = 15 - 7 = 8</span></li>
+                                            <li>Check: 8 + 7 = 15 ✓</li>
+                                        </ol>
+                                    </div>
+                                </div>
+
+                                <div class="example-card">
+                                    <div class="example-header">
+                                        <h5>📝 Problem 2</h5>
+                                        <span class="example-badge">Geometry</span>
+                                    </div>
+                                    <p class="problem-text">"The perimeter of a rectangle is 30cm. The length is 3cm more than the width. Find the dimensions."</p>
+                                    <div class="solution-steps">
+                                        <h6>Solution:</h6>
+                                        <ol>
+                                            <li>Let width = x, so length = x + 3</li>
+                                            <li>Perimeter = 2 × (length + width)</li>
+                                            <li>Equation: <span class="math">2(x + x + 3) = 30</span></li>
+                                            <li><span class="math">2(2x + 3) = 30 → 4x + 6 = 30</span></li>
+                                            <li><span class="math">4x = 24 → x = 6</span></li>
+                                            <li>Width = 6cm, Length = 9cm</li>
+                                        </ol>
+                                    </div>
+                                </div>
+
+                                <div class="example-card">
+                                    <div class="example-header">
+                                        <h5>📝 Problem 3</h5>
+                                        <span class="example-badge">Money</span>
+                                    </div>
+                                    <p class="problem-text">"3 apples and 2 oranges cost £2.80. 1 apple costs 60p. How much does 1 orange cost?"</p>
+                                    <div class="solution-steps">
+                                        <h6>Solution:</h6>
+                                        <ol>
+                                            <li>Let orange cost = x pence</li>
+                                            <li>Apple = 60p</li>
+                                            <li>Equation: <span class="math">3(60) + 2x = 280</span></li>
+                                            <li><span class="math">180 + 2x = 280 → 2x = 100</span></li>
+                                            <li><span class="math">x = 50p</span></li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 6: Quadratic Equations (Intro) -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>6. Quadratic Equations (Introduction)</h3>
+                            <span class="module-time">~7 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <p class="intro-text">Quadratic equations contain an x² term. They can have <strong>two solutions</strong>.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">ax² + bx + c = 0</div>
+                                <div class="formula-description">Standard form of a quadratic equation</div>
+                            </div>
+
+                            <div class="rules-section">
+                                <h4>Solving Methods:</h4>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">🔍</span>
+                                        <h5>Factorising</h5>
+                                    </div>
+                                    <p>Rewrite as two brackets and solve</p>
+                                    <div class="rule-example">
+                                        <span class="math">x² - 5x + 6 = 0</span><br>
+                                        <span class="math">(x - 2)(x - 3) = 0</span><br>
+                                        <span class="math">x = 2 or x = 3</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">📐</span>
+                                        <h5>Quadratic Formula</h5>
+                                    </div>
+                                    <p>Use when factorising is difficult</p>
+                                    <div class="rule-example">
+                                        <span class="math">x = (-b ± √(b² - 4ac)) / 2a</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Practice:</h4>
+                                <div class="quadratic-practice">
+                                    <div class="quiz-card">
+                                        <span class="quiz-text">Solve: x² - 9 = 0</span>
+                                        <div class="quiz-options">
+                                            <button class="quiz-opt" onclick="equationsApp.checkQuad(this, false, 'x = 3')">x = 3</button>
+                                            <button class="quiz-opt" data-correct="true" onclick="equationsApp.checkQuad(this, true, 'x = 3 or x = -3')">x = 3 or x = -3</button>
+                                            <button class="quiz-opt" onclick="equationsApp.checkQuad(this, false, 'x = -3')">x = -3</button>
+                                            <button class="quiz-opt" onclick="equationsApp.checkQuad(this, false, 'x = 9')">x = 9</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Practice Quiz Section -->
+                <div class="quiz-section card">
+                    <h2>Topic Quiz: Equations</h2>
+                    <div id="quiz-container">
+                        <div class="quiz-start">
+                            <p>Test your understanding with these practice questions!</p>
+                            <button class="btn btn-primary" onclick="equationsApp.startQuiz()">Start Quiz</button>
+                        </div>
+                        <div class="quiz-active" id="quiz-active" style="display:none;"></div>
+                        <div class="quiz-results" id="quiz-results" style="display:none;"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../src/js/equations.js"></script>
+    <script src="../src/js/main.js"></script>
+</body>
+</html>

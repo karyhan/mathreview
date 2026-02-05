@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambridge Math Reviewer</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body class="light-theme">
+    <!-- Sound Elements -->
+    <audio id="soundClick" preload="auto">
+        <source src="sounds/DefaultClick.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="soundCorrect" preload="auto">
+        <source src="sounds/Corect-Answer.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="soundIncorrect" preload="auto">
+        <source src="sounds/Incorrect-Answer.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="soundAchievement" preload="auto">
+        <source src="sounds/Notification-achievement.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="soundStars1-2" preload="auto">
+        <source src="sounds/1-2-Stars.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="soundStars3" preload="auto">
+        <source src="sounds/3-Stars.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                    </svg>
+                    <span>Math Reviewer</span>
+                </div>
+                <div class="sidebar-actions">
+                    <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"/>
+                            <line x1="12" y1="1" x2="12" y2="3"/>
+                            <line x1="12" y1="21" x2="12" y2="23"/>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                            <line x1="1" y1="12" x2="3" y2="12"/>
+                            <line x1="21" y1="12" x2="23" y2="12"/>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+                    <button class="sidebar-toggle" id="sidebarToggle">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M11 19l-7-7 7-7M18 19l-7-7 7-7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <nav class="nav">
+                <button class="nav-item active" data-page="home">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9,22 9,12 15,12 15,22"/>
+                    </svg>
+                    <span>Home</span>
+                </button>
+                <button class="nav-item" data-page="topics">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                    </svg>
+                    <span>Topics</span>
+                </button>
+                <button class="nav-item" data-page="quiz">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                    </svg>
+                    <span>Quiz</span>
+                </button>
+                <button class="nav-item" data-page="flashcards">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <path d="M9 3v18"/>
+                        <path d="M15 3v18"/>
+                    </svg>
+                    <span>Flashcards</span>
+                </button>
+                <button class="nav-item" data-page="formulas">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                        <path d="M8 7h6M8 11h6M8 15h6"/>
+                    </svg>
+                    <span>Formulas</span>
+                </button>
+                <button class="nav-item" data-page="progress">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                        <polyline points="22,4 12,14.01 9,11.01"/>
+                    </svg>
+                    <span>Progress</span>
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Pages Container -->
+            <div id="pages">
+                <!-- Home Page -->
+                <section class="page active" id="page-home">
+                    <header class="page-header">
+                        <h1>Welcome to Cambridge Math Reviewer</h1>
+                        <p class="subtitle">Master IGCSE Mathematics with active learning</p>
+                    </header>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: linear-gradient(135deg, #007AFF, #5856D6);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                                </svg>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value" id="totalTopics">0</div>
+                                <div class="stat-label">Topics</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: linear-gradient(135deg, #34C759, #30D158);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                </svg>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value" id="totalQuizzes">0</div>
+                                <div class="stat-label">Quiz Questions</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: linear-gradient(135deg, #FF9500, #FF6B00);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                                </svg>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value" id="totalFlashcards">0</div>
+                                <div class="stat-label">Flashcards</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: linear-gradient(135deg, #FF3B30, #FF453A);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22,4 12,14.01 9,11.01"/>
+                                </svg>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value" id="accuracy">0%</div>
+                                <div class="stat-label">Accuracy</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="categories-grid" id="categoriesGrid"></div>
+                </section>
+
+                <!-- Topics Page -->
+                <section class="page" id="page-topics">
+                    <header class="page-header">
+                        <h1>Topics</h1>
+                        <p class="subtitle">Browse all Cambridge IGCSE Math topics</p>
+                    </header>
+                    <div class="topics-container" id="topicsContainer"></div>
+                </section>
+
+                <!-- Quiz Page -->
+                <section class="page" id="page-quiz">
+                    <header class="page-header">
+                        <h1>Quiz</h1>
+                        <p class="subtitle">Test your knowledge</p>
+                    </header>
+                    <div class="quiz-container" id="quizContainer">
+                        <div class="quiz-setup">
+                            <div class="card">
+                                <h2>Start a Quiz</h2>
+                                <div class="form-group">
+                                    <label>Select Category</label>
+                                    <select id="quizCategory">
+                                        <option value="all">All Categories</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Select Level</label>
+                                    <select id="quizLevel">
+                                        <option value="all">All Levels</option>
+                                        <option value="foundation">Foundation</option>
+                                        <option value="higher">Higher</option>
+                                        <option value="advanced">Advanced</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn-primary" id="startQuiz">Start Quiz</button>
+                            </div>
+                        </div>
+                        <div class="quiz-active" id="quizActive" style="display: none;">
+                            <div class="quiz-progress">
+                                <div class="quiz-progress-bar">
+                                    <div class="quiz-progress-fill" id="quizProgressFill"></div>
+                                </div>
+                                <span id="quizQuestionNum">1 / 10</span>
+                            </div>
+                            <div class="quiz-question-card">
+                                <h3 id="quizQuestionText"></h3>
+                                <div class="quiz-options" id="quizOptions"></div>
+                                <div class="quiz-feedback" id="quizFeedback" style="display: none;">
+                                    <p id="quizFeedbackText"></p>
+                                    <button class="btn btn-primary" id="nextQuestion">Next</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="quiz-results" id="quizResults" style="display: none;">
+                            <div class="card results-card">
+                                <h2>Quiz Complete!</h2>
+                                <div class="results-score">
+                                    <div class="score-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle cx="50" cy="50" r="45" fill="none" stroke="#e5e7eb" stroke-width="8"/>
+                                            <circle id="scoreCircle" cx="50" cy="50" r="45" fill="none" stroke="#34C759" stroke-width="8" stroke-dasharray="283" stroke-dashoffset="283" transform="rotate(-90 50 50)"/>
+                                        </svg>
+                                        <div class="score-text">
+                                            <span id="finalScore">0%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p id="resultsMessage">Great effort!</p>
+                                <button class="btn btn-primary" id="retryQuiz">Try Again</button>
+                                <button class="btn btn-secondary" id="backToSetup">Back to Topics</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Flashcards Page -->
+                <section class="page" id="page-flashcards">
+                    <header class="page-header">
+                        <h1>Flashcards</h1>
+                        <p class="subtitle">Study key concepts and formulas</p>
+                    </header>
+                    <div class="flashcards-container" id="flashcardsContainer">
+                        <div class="flashcard-setup">
+                            <div class="card">
+                                <h2>Choose a Category</h2>
+                                <div class="form-group">
+                                    <select id="flashcardCategory">
+                                        <option value="all">All Categories</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn-primary" id="startFlashcards">Start Studying</button>
+                            </div>
+                        </div>
+                        <div class="flashcard-active" id="flashcardActive" style="display: none;">
+                            <div class="flashcard-counter" id="flashcardCounter">1 / 10</div>
+                            <div class="flashcard" id="flashcard">
+                                <div class="flashcard-inner">
+                                    <div class="flashcard-front">
+                                        <p id="flashcardFrontText"></p>
+                                        <span class="flashcard-hint">Click to flip</span>
+                                    </div>
+                                    <div class="flashcard-back">
+                                        <p id="flashcardBackText"></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flashcard-controls">
+                                <button class="btn btn-secondary" id="prevFlashcard">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M15 19l-7-7 7-7"/>
+                                    </svg>
+                                </button>
+                                <button class="btn btn-primary" id="nextFlashcard">
+                                    Next
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Formulas Page -->
+                <section class="page" id="page-formulas">
+                    <header class="page-header">
+                        <h1>Formulas</h1>
+                        <p class="subtitle">Essential formulas for your exams</p>
+                    </header>
+                    <div class="formulas-container" id="formulasContainer"></div>
+                </section>
+
+                <!-- Progress Page -->
+                <section class="page" id="page-progress">
+                    <header class="page-header">
+                        <h1>Progress</h1>
+                        <p class="subtitle">Track your learning journey</p>
+                    </header>
+                    <div class="progress-container" id="progressContainer">
+                        <div class="progress-overview">
+                            <div class="card">
+                                <h2>Your Progress</h2>
+                                <div class="progress-stats">
+                                    <div class="progress-stat">
+                                        <span class="progress-label">Questions Answered</span>
+                                        <span class="progress-value" id="questionsAnswered">0</span>
+                                    </div>
+                                    <div class="progress-stat">
+                                        <span class="progress-label">Correct Answers</span>
+                                        <span class="progress-value" id="correctAnswers">0</span>
+                                    </div>
+                                    <div class="progress-stat">
+                                        <span class="progress-label">Study Streak</span>
+                                        <span class="progress-value" id="studyStreak">0 days</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="progress-by-topic" id="progressByTopic"></div>
+                    </div>
+                </section>
+
+                <!-- Topic Detail Page -->
+                <section class="page" id="page-topic-detail">
+                    <div class="topic-detail-header">
+                        <button class="back-btn" onclick="app.navigate('topics')">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M15 19l-7-7 7-7"/>
+                            </svg>
+                            Back to Topics
+                        </button>
+                        <div class="topic-breadcrumb" id="topicBreadcrumb"></div>
+                    </div>
+
+                    <div class="topic-detail-content">
+                        <!-- Topic Overview -->
+                        <div class="topic-overview-card card" id="topicOverview"></div>
+
+                        <!-- Tab Navigation -->
+                        <div class="topic-tabs">
+                            <button class="topic-tab active" data-tab="explanation">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14,2 14,8 20,8"/>
+                                    <line x1="16" y1="13" x2="8" y2="13"/>
+                                    <line x1="16" y1="17" x2="8" y2="17"/>
+                                    <polyline points="10,9 9,9 8,9"/>
+                                </svg>
+                                Explanation
+                            </button>
+                            <button class="topic-tab" data-tab="examples">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                Examples
+                            </button>
+                            <button class="topic-tab" data-tab="quiz">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                </svg>
+                                Practice Quiz
+                            </button>
+                            <button class="topic-tab" data-tab="formulas">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                                </svg>
+                                Formulas
+                            </button>
+                        </div>
+
+                        <!-- Tab Content -->
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="tab-explanation"></div>
+                            <div class="tab-pane" id="tab-examples"></div>
+                            <div class="tab-pane" id="tab-quiz"></div>
+                            <div class="tab-pane" id="tab-formulas"></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="src/js/app.js"></script>
+</body>
+</html>

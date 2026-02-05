@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integers - Cambridge Math Reviewer</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/topic-detail.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                    </svg>
+                    <span>Math Reviewer</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M11 19l-7-7 7-7M18 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+            </div>
+            <nav class="nav">
+                <a class="nav-item" href="../index.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-item" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    <span>Topics</span>
+                </a>
+                <a class="nav-item" href="../quiz.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>Quiz</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="topic-detail-header">
+                <a class="back-btn" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 19l-7-7 7-7"/>
+                    </svg>
+                    Back to Topics
+                </a>
+                <div class="topic-breadcrumb">
+                    <a href="../topics.html" class="category">Number</a>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                    <span>Integers</span>
+                </div>
+            </div>
+
+            <div class="topic-detail-content">
+                <!-- Topic Overview -->
+                <div class="topic-overview-card card">
+                    <h1>Integers</h1>
+                    <div class="topic-meta">
+                        <span class="topic-level foundation">Foundation</span>
+                    </div>
+                    <p class="description">Positive and negative whole numbers including zero. Learn to work with integers confidently for calculations, temperature changes, and financial mathematics.</p>
+                </div>
+
+                <!-- Interactive Learning Modules -->
+                <div class="learning-modules">
+                    <!-- Module 1: Number Line Visualization -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>1. Understanding Integers with Number Line</h3>
+                            <span class="module-time">~5 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <p class="intro-text">Integers are whole numbers that can be positive, negative, or zero. Use the interactive number line below to explore!</p>
+
+                            <!-- Interactive Number Line -->
+                            <div class="interactive-number-line">
+                                <div class="number-line-container">
+                                    <div class="number-line">
+                                        <span class="number-point" data-value="-5">-5</span>
+                                        <span class="number-point" data-value="-4">-4</span>
+                                        <span class="number-point" data-value="-3">-3</span>
+                                        <span class="number-point" data-value="-2">-2</span>
+                                        <span class="number-point" data-value="-1">-1</span>
+                                        <span class="number-point zero" data-value="0">0</span>
+                                        <span class="number-point" data-value="1">1</span>
+                                        <span class="number-point" data-value="2">2</span>
+                                        <span class="number-point" data-value="3">3</span>
+                                        <span class="number-point" data-value="4">4</span>
+                                        <span class="number-point" data-value="5">5</span>
+                                    </div>
+                                </div>
+                                <div class="number-line-controls">
+                                    <label>Select a number to see its position:</label>
+                                    <div class="number-quiz">
+                                        <span class="quiz-question">Which number is larger: <strong>-3</strong> or <strong>1</strong>?</span>
+                                        <div class="quiz-options-inline">
+                                            <button class="quiz-btn" data-correct="false">-3</button>
+                                            <button class="quiz-btn" data-correct="true">1</button>
+                                        </div>
+                                        <span class="quiz-feedback"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="key-points-box">
+                                <h4>Key Points:</h4>
+                                <ul class="key-points">
+                                    <li>Numbers <strong>increase</strong> from left to right on the number line</li>
+                                    <li>Negative numbers are always <strong>less than</strong> positive numbers</li>
+                                    <li>Zero is neither positive nor negative - it's neutral</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 2: Addition and Subtraction -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>2. Adding and Subtracting Integers</h3>
+                            <span class="module-time">~8 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <div class="rules-section">
+                                <h4>The Golden Rules:</h4>
+                                <div class="rule-card">
+                                    <div class="rule-header same-sign">
+                                        <span class="rule-icon">🔗</span>
+                                        <h5>Same Signs</h5>
+                                    </div>
+                                    <p><strong>Add the numbers</strong> and keep the sign</p>
+                                    <div class="rule-example">
+                                        <span class="math">(-3) + (-5) = -8</span>
+                                        <span class="math">(both negative → answer negative)</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header diff-sign">
+                                        <span class="rule-icon">⚖️</span>
+                                        <h5>Different Signs</h5>
+                                    </div>
+                                    <p><strong>Subtract</strong> the smaller from the larger, keep the sign of the larger</p>
+                                    <div class="rule-example">
+                                        <span class="math">(-3) + 5 = 2</span>
+                                        <span class="math">(5 is larger and positive → answer positive)</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header subtract">
+                                        <span class="rule-icon">🔄</span>
+                                        <h5>Subtracting Negatives</h5>
+                                    </div>
+                                    <p>Subtracting a negative = <strong>adding</strong></p>
+                                    <div class="rule-example">
+                                        <span class="math">7 - (-3) = 7 + 3 = 10</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Interactive Practice -->
+                            <div class="interactive-practice">
+                                <h4>Step-by-Step Practice</h4>
+                                <div class="step-problem" data-problem="-8 + (-5)">
+                                    <div class="problem-text">Solve: -8 + (-5) = ?</div>
+                                    <div class="step-buttons">
+                                        <button class="step-btn" data-step="1" onclick="integersApp.showStep(1)">
+                                            <span class="step-num">1</span> Identify signs
+                                        </button>
+                                        <button class="step-btn" data-step="2" onclick="integersApp.showStep(2)">
+                                            <span class="step-num">2</span> Apply rule
+                                        </button>
+                                        <button class="step-btn" data-step="3" onclick="integersApp.showStep(3)">
+                                            <span class="step-num">3</span> Calculate
+                                        </button>
+                                    </div>
+                                    <div class="step-explanation" id="step-explanation"></div>
+                                    <div class="answer-section">
+                                        <input type="number" id="answer-input" placeholder="Your answer">
+                                        <button class="btn btn-primary" onclick="integersApp.checkAnswer()">Check</button>
+                                        <span class="answer-feedback"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 3: Multiplication and Division -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>3. Multiplying and Dividing Integers</h3>
+                            <span class="module-time">~6 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <div class="sign-chart">
+                                <h4>The Sign Chart</h4>
+                                <div class="sign-table">
+                                    <table>
+                                        <tr>
+                                            <th>Operation</th>
+                                            <th>Same Signs</th>
+                                            <th>Different Signs</th>
+                                        </tr>
+                                        <tr>
+                                            <td>× or ÷</td>
+                                            <td class="positive">Positive (+)</td>
+                                            <td class="negative">Negative (−)</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                <div class="mnemonic-card">
+                                    <strong>Remember:</strong> "Same signs stay positive, different signs are negative"
+                                </div>
+                            </div>
+
+                            <!-- Interactive Examples Generator -->
+                            <div class="examples-generator">
+                                <h4>Practice Generator</h4>
+                                <p>Click "Generate" to get random practice problems:</p>
+                                <div class="generator-controls">
+                                    <button class="btn btn-secondary" onclick="integersApp.generateProblem('mult')">Generate Multiplication</button>
+                                    <button class="btn btn-secondary" onclick="integersApp.generateProblem('div')">Generate Division</button>
+                                </div>
+                                <div class="generated-problem" id="generated-problem"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 4: Absolute Value -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>4. Absolute Value</h3>
+                            <span class="module-time">~4 min</span>
+                        </div>
+
+                        <div class="module-content">
+                            <p class="intro-text">The absolute value of a number is its <strong>distance from zero</strong> on the number line. Distance is always positive!</p>
+
+                            <div class="interactive-absolute">
+                                <div class="abs-visualizer">
+                                    <div class="abs-number-line">
+                                        <span class="abs-point" data-val="-5">-5</span>
+                                        <span class="abs-point" data-val="-4">-4</span>
+                                        <span class="abs-point" data-val="-3">-3</span>
+                                        <span class="abs-point" data-val="-2">-2</span>
+                                        <span class="abs-point" data-val="-1">-1</span>
+                                        <span class="abs-zero">0</span>
+                                        <span class="abs-point" data-val="1">1</span>
+                                        <span class="abs-point" data-val="2">2</span>
+                                        <span class="abs-point" data-val="3">3</span>
+                                        <span class="abs-point" data-val="4">4</span>
+                                        <span class="abs-point" data-val="5">5</span>
+                                    </div>
+                                    <div class="abs-controls">
+                                        <label>Click a number to see its absolute value:</label>
+                                        <div class="abs-result" id="abs-result">Select a number above</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="practice-section">
+                                <h4>Quick Practice:</h4>
+                                <div class="abs-quiz">
+                                    <div class="quiz-card" data-question="|-7|">
+                                        <span class="quiz-text">What is |-7|?</span>
+                                        <div class="quiz-options">
+                                            <button class="quiz-opt" onclick="integersApp.checkAbs(this, -7)">-7</button>
+                                            <button class="quiz-opt" data-correct="7" onclick="integersApp.checkAbs(this, 7)">7</button>
+                                            <button class="quiz-opt" onclick="integersApp.checkAbs(this, 0)">0</button>
+                                        </div>
+                                    </div>
+                                    <div class="quiz-card" data-question="|12|">
+                                        <span class="quiz-text">What is |12|?</span>
+                                        <div class="quiz-options">
+                                            <button class="quiz-opt" onclick="integersApp.checkAbs(this, -12)">-12</button>
+                                            <button class="quiz-opt" data-correct="12" onclick="integersApp.checkAbs(this, 12)">12</button>
+                                            <button class="quiz-opt" onclick="integersApp.checkAbs(this, 0)">0</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Practice Quiz Section -->
+                <div class="quiz-section card">
+                    <h2>Topic Quiz: Integers</h2>
+                    <div id="quiz-container">
+                        <div class="quiz-start">
+                            <p>Test your understanding with these practice questions!</p>
+                            <button class="btn btn-primary" onclick="integersApp.startQuiz()">Start Quiz</button>
+                        </div>
+                        <div class="quiz-active" id="quiz-active" style="display:none;"></div>
+                        <div class="quiz-results" id="quiz-results" style="display:none;"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../src/js/integers.js"></script>
+    <script src="../src/js/main.js"></script>
+</body>
+</html>

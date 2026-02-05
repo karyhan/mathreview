@@ -1,0 +1,298 @@
+{
+  "categories": [
+    {
+      "id": "number",
+      "name": "Number",
+      "icon": "🔢",
+      "color": "#007AFF",
+      "description": "Numbers, calculations, and numerical relationships",
+      "topics": [
+        {
+          "id": "integers",
+          "name": "Integers",
+          "level": "foundation",
+          "description": "Positive and negative whole numbers including zero",
+          "concepts": [
+            "Understanding place value",
+            "Ordering integers",
+            "Operations with positive and negative numbers",
+            "Absolute value and modulus"
+          ]
+        },
+        {
+          "id": "fractions",
+          "name": "Fractions, Decimals, Percentages",
+          "level": "foundation",
+          "description": "Understanding and calculating with parts of whole numbers",
+          "concepts": [
+            "Equivalent fractions and simplification",
+            "Mixed numbers and improper fractions",
+            "Fraction operations (add, subtract, multiply, divide)",
+            "Decimal places and significant figures",
+            "Converting between fractions, decimals, and percentages",
+            "Percentage increase and decrease",
+            "Reverse percentages"
+          ]
+        },
+        {
+          "id": "ratios",
+          "name": "Ratio and Proportion",
+          "level": "foundation",
+          "description": "Comparing quantities and proportional relationships",
+          "concepts": [
+            "Simplifying ratios",
+            "Sharing in a given ratio",
+            "Direct and inverse proportion",
+            "Scale drawings and maps",
+            "Compound measures (speed, density)"
+          ]
+        },
+        {
+          "id": "powers",
+          "name": "Powers and Roots",
+          "level": "foundation",
+          "description": "Indices, standard form, and surds",
+          "concepts": [
+            "Index laws (multiplication, division, power of power)",
+            "Negative and fractional indices",
+            "Standard form (scientific notation)",
+            "Surds and rationalizing denominators",
+            "Calculating with square and cube roots"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "algebra",
+      "name": "Algebra",
+      "icon": "∑",
+      "color": "#5856D6",
+      "description": "Symbols, equations, and mathematical relationships",
+      "topics": [
+        {
+          "id": "basics",
+          "name": "Algebraic Basics",
+          "level": "foundation",
+          "description": "Introduction to algebraic notation and manipulation",
+          "concepts": [
+            "Algebraic notation and vocabulary",
+            "Collecting like terms",
+            "Expanding brackets",
+            "Factorising expressions",
+            "Algebraic fractions"
+          ]
+        },
+        {
+          "id": "equations",
+          "name": "Equations",
+          "level": "foundation",
+          "description": "Solving linear and quadratic equations",
+          "concepts": [
+            "Solving linear equations",
+            "Forming equations from word problems",
+            "Simultaneous linear equations",
+            "Quadratic equations by factorising",
+            "Quadratic formula",
+            "Completing the square"
+          ]
+        },
+        {
+          "id": "inequalities",
+          "name": "Inequalities",
+          "level": "higher",
+          "description": "Solving and representing inequalities",
+          "concepts": [
+            "Linear inequalities",
+            "Quadratic inequalities",
+            "Representing inequalities on number lines",
+            "Graphical solution of inequalities"
+          ]
+        },
+        {
+          "id": "functions",
+          "name": "Functions",
+          "level": "higher",
+          "description": "Understanding and working with functions",
+          "concepts": [
+            "Function notation",
+            "Domain and range",
+            "Composite functions",
+            "Inverse functions",
+            "Graphs of functions"
+          ]
+        },
+        {
+          "id": "sequences",
+          "name": "Sequences",
+          "level": "foundation",
+          "description": "Patterns and sequences in numbers",
+          "concepts": [
+            "Arithmetic sequences",
+            "Geometric sequences",
+            "Quadratic sequences",
+            "nth term rules"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "name": "Geometry",
+      "icon": "📐",
+      "color": "#FF9500",
+      "description": "Shapes, space, and measurements",
+      "topics": [
+        {
+          "id": "angles",
+          "name": "Angles",
+          "level": "foundation",
+          "description": "Properties of angles and lines",
+          "concepts": [
+            "Angle facts (at a point, on a line, in triangles)",
+            "Parallel lines and corresponding angles",
+            "Angles in polygons",
+            "Circle theorems"
+          ]
+        },
+        {
+          "id": "shapes",
+          "name": "2D Shapes",
+          "level": "foundation",
+          "description": "Properties of two-dimensional shapes",
+          "concepts": [
+            "Triangles and their properties",
+            "Quadrilaterals and their properties",
+            "Polygons",
+            "Congruent shapes",
+            "Similar shapes",
+            "Area and perimeter formulas"
+          ]
+        },
+        {
+          "id": "3d",
+          "name": "3D Shapes",
+          "level": "foundation",
+          "description": "Properties of three-dimensional shapes",
+          "concepts": [
+            "Nets of 3D shapes",
+            "Surface area",
+            "Volume of prisms, cylinders, pyramids, cones, spheres",
+            "Plans and elevations"
+          ]
+        },
+        {
+          "id": "transformations",
+          "name": "Transformations",
+          "level": "foundation",
+          "description": "Moving and changing shapes",
+          "concepts": [
+            "Reflections",
+            "Rotations",
+            "Translations",
+            "Enlargements",
+            "Combined transformations"
+          ]
+        },
+        {
+          "id": "vectors",
+          "name": "Vectors",
+          "level": "higher",
+          "description": "Direction and magnitude",
+          "concepts": [
+            "Vector notation",
+            "Column vectors",
+            "Vector arithmetic",
+            "Parallel and perpendicular vectors",
+            "Vector geometry proofs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics & Probability",
+      "icon": "📊",
+      "color": "#34C759",
+      "description": "Data handling and chance",
+      "topics": [
+        {
+          "id": "data",
+          "name": "Data Handling",
+          "level": "foundation",
+          "description": "Collecting, organizing, and representing data",
+          "concepts": [
+            "Data collection methods",
+            "Frequency tables",
+            "Bar charts, pie charts, pictograms",
+            "Histograms",
+            "Scatter graphs and correlation",
+            "Line graphs"
+          ]
+        },
+        {
+          "id": "averages",
+          "name": "Averages and Spread",
+          "level": "foundation",
+          "description": "Measures of central tendency and dispersion",
+          "concepts": [
+            "Mean, median, mode",
+            "Range and interquartile range",
+            "Box plots (box-and-whisker)",
+            "Cumulative frequency",
+            "Standard deviation"
+          ]
+        },
+        {
+          "id": "probability",
+          "name": "Probability",
+          "level": "foundation",
+          "description": "The mathematics of chance",
+          "concepts": [
+            "Basic probability",
+            "Relative frequency",
+            "Expected outcomes",
+            "Independent and dependent events",
+            "Tree diagrams",
+            "Conditional probability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculus",
+      "name": "Calculus",
+      "icon": "∫",
+      "color": "#FF3B30",
+      "description": "Rates of change and accumulation",
+      "topics": [
+        {
+          "id": "differentiation",
+          "name": "Differentiation",
+          "level": "advanced",
+          "description": "Finding rates of change and gradients",
+          "concepts": [
+            "Gradient of a curve",
+            "Differentiating polynomials",
+            "Product and quotient rules",
+            "Chain rule",
+            "Stationary points",
+            "Applications to kinematics"
+          ]
+        },
+        {
+          "id": "integration",
+          "name": "Integration",
+          "level": "advanced",
+          "description": "Finding areas and solving differential equations",
+          "concepts": [
+            "Indefinite integration",
+            "Definite integrals",
+            "Area under a curve",
+            "Area between curves",
+            "Kinematics applications"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sequences - Cambridge Math Reviewer</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/topic-detail.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                    </svg>
+                    <span>Math Reviewer</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M11 19l-7-7 7-7M18 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+            </div>
+            <nav class="nav">
+                <a class="nav-item" href="../index.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-item" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    <span>Topics</span>
+                </a>
+                <a class="nav-item" href="../quiz.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>Quiz</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="topic-detail-header">
+                <a class="back-btn" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 19l-7-7 7-7"/>
+                    </svg>
+                    Back to Topics
+                </a>
+                <div class="topic-breadcrumb">
+                    <a href="../topics.html" class="category">Algebra</a>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                    <span>Sequences</span>
+                </div>
+            </div>
+
+            <div class="topic-detail-content">
+                <div class="topic-overview-card card">
+                    <h1>Sequences</h1>
+                    <div class="topic-meta">
+                        <span class="topic-level foundation">Foundation</span>
+                    </div>
+                    <p class="description">Learn to recognise, describe, and continue sequences. Master arithmetic, geometric, and quadratic sequences, along with special sequences like Fibonacci and powers.</p>
+                </div>
+
+                <div class="learning-modules">
+                    <!-- Module 1: Understanding Sequences -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>1. What is a Sequence?</h3>
+                            <span class="module-time">~4 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">A sequence is a list of numbers that follows a <strong>pattern or rule</strong>. Each number in the sequence is called a <strong>term</strong>.</p>
+
+                            <div class="sequence-visualizer">
+                                <h4>Interactive Sequence Builder:</h4>
+                                <div class="sequence-display" id="sequence-display">
+                                    <span class="seq-term">2</span>
+                                    <span class="seq-arrow">→</span>
+                                    <span class="seq-term">5</span>
+                                    <span class="seq-arrow">→</span>
+                                    <span class="seq-term">8</span>
+                                    <span class="seq-arrow">→</span>
+                                    <span class="seq-term">11</span>
+                                    <span class="seq-arrow">→</span>
+                                    <span class="seq-term highlight">?</span>
+                                </div>
+                                <div class="sequence-controls">
+                                    <label>Rule: Add <input type="number" id="seq-diff" value="3" min="1" max="20" onchange="sequencesApp.updateSequence()"> to each term</label>
+                                </div>
+                                <div class="sequence-question">
+                                    <p>What is the next term?</p>
+                                    <input type="number" id="seq-answer" placeholder="Your answer">
+                                    <button class="btn btn-primary" onclick="sequencesApp.checkSequence()">Check</button>
+                                    <span class="answer-feedback" id="seq-feedback"></span>
+                                </div>
+                            </div>
+
+                            <div class="key-points-box">
+                                <h4>Key Terms:</h4>
+                                <ul class="key-points">
+                                    <li><strong>Term:</strong> Each number in a sequence</li>
+                                    <li><strong>Position (n):</strong> Where a term is in the sequence (1st, 2nd, 3rd...)</li>
+                                    <li><strong>Rule:</strong> The pattern that generates the sequence</li>
+                                    <li><strong>nth term:</strong> A formula to find any term</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 2: Arithmetic Sequences -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>2. Arithmetic (Linear) Sequences</h3>
+                            <span class="module-time">~7 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Arithmetic sequences have a <strong>constant difference</strong> between consecutive terms. They increase or decrease by the same amount each time.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">nth term = an + b</div>
+                                <div class="formula-description">where a = common difference, b = adjustment</div>
+                            </div>
+
+                            <div class="rules-section">
+                                <h4>Finding the nth Term:</h4>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">1️⃣</span>
+                                        <h5>Step 1: Find the Difference</h5>
+                                    </div>
+                                    <p>The common difference becomes the coefficient of n</p>
+                                    <div class="rule-example">
+                                        <span class="math">Sequence: 3, 7, 11, 15, ...</span><br>
+                                        <span class="math">Difference: +4, so nth term starts with 4n</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">2️⃣</span>
+                                        <h5>Step 2: Find the Adjustment</h5>
+                                    </div>
+                                    <p>What must you add/subtract to get the first term?</p>
+                                    <div class="rule-example">
+                                        <span class="math">When n=1: 4n = 4, but we want 3</span><br>
+                                        <span class="math">4n - 1 = 3</span><br>
+                                        <span class="math" style="color: var(--green);">nth term = 4n - 1</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Practice:</h4>
+                                <div class="arithmetic-quiz">
+                                    <div class="quiz-card">
+                                        <span class="quiz-text">Find the nth term of: 5, 9, 13, 17, ...</span>
+                                        <div class="quiz-options">
+                                            <button class="quiz-opt" onclick="sequencesApp.checkArith(this, false, '4n + 1')">4n + 1</button>
+                                            <button class="quiz-opt" data-correct="true" onclick="sequencesApp.checkArith(this, true, '4n + 1')">4n + 1</button>
+                                            <button class="quiz-opt" onclick="sequencesApp.checkArith(this, false, '5n + 4')">5n + 4</button>
+                                            <button class="quiz-opt" onclick="sequencesApp.checkArith(this, false, 'n + 4')">n + 4</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 3: Geometric Sequences -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>3. Geometric Sequences</h3>
+                            <span class="module-time">~5 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Geometric sequences have a <strong>constant ratio</strong> between consecutive terms. You <strong>multiply or divide</strong> by the same number each time.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">nth term = arⁿ⁻¹</div>
+                                <div class="formula-description">where a = first term, r = common ratio</div>
+                            </div>
+
+                            <div class="equation-builder">
+                                <h4>Example: 2, 6, 18, 54, ...</h4>
+                                <div class="equation-step">
+                                    <span class="step-label">Ratio:</span>
+                                    <div class="equation">6 ÷ 2 = 3, 18 ÷ 6 = 3, 54 ÷ 18 = <span class="highlight">3</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">First term:</span>
+                                    <div class="equation">a = <span class="highlight">2</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Formula:</span>
+                                    <div class="equation">nth term = <span class="highlight">2 × 3ⁿ⁻¹</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">5th term:</span>
+                                    <div class="equation">2 × 3⁴ = 2 × 81 = <span class="highlight">162</span></div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Sequence Generator:</h4>
+                                <div class="generator-controls">
+                                    <label>First term: <input type="number" id="geo-a" value="3" min="1"></label>
+                                    <label>Ratio: <input type="number" id="geo-r" value="2" min="2" max="5"></label>
+                                    <label>Terms: <input type="number" id="geo-n" value="6" min="3" max="10"></label>
+                                    <button class="btn btn-primary" onclick="sequencesApp.generateGeometric()">Generate</button>
+                                </div>
+                                <div class="generated-problem" id="geo-result"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 4: Special Sequences -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>4. Special Sequences</h3>
+                            <span class="module-time">~5 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Some sequences have famous patterns that appear frequently in mathematics.</p>
+
+                            <div class="special-sequences">
+                                <div class="special-seq-card">
+                                    <div class="seq-header">
+                                        <h5>🔢 Fibonacci</h5>
+                                    </div>
+                                    <p>Each term is the sum of the previous two terms</p>
+                                    <div class="seq-display-inline">
+                                        <span class="seq-term">1</span>
+                                        <span class="seq-term">1</span>
+                                        <span class="seq-term">2</span>
+                                        <span class="seq-term">3</span>
+                                        <span class="seq-term">5</span>
+                                        <span class="seq-term">8</span>
+                                        <span class="seq-term">13</span>
+                                        <span class="seq-term">21</span>
+                                    </div>
+                                    <p class="seq-note">Rule: F(n) = F(n-1) + F(n-2)</p>
+                                </div>
+
+                                <div class="special-seq-card">
+                                    <div class="seq-header">
+                                        <h5>📐 Square Numbers</h5>
+                                    </div>
+                                    <p>The pattern of numbers when you square integers</p>
+                                    <div class="seq-display-inline">
+                                        <span class="seq-term">1</span>
+                                        <span class="seq-term">4</span>
+                                        <span class="seq-term">9</span>
+                                        <span class="seq-term">16</span>
+                                        <span class="seq-term">25</span>
+                                        <span class="seq-term">36</span>
+                                        <span class="seq-term">49</span>
+                                        <span class="seq-term">64</span>
+                                    </div>
+                                    <p class="seq-note">Rule: n²</p>
+                                </div>
+
+                                <div class="special-seq-card">
+                                    <div class="seq-header">
+                                        <h5>🔺 Triangle Numbers</h5>
+                                    </div>
+                                    <p>Numbers that can form a triangular dot pattern</p>
+                                    <div class="seq-display-inline">
+                                        <span class="seq-term">1</span>
+                                        <span class="seq-term">3</span>
+                                        <span class="seq-term">6</span>
+                                        <span class="seq-term">10</span>
+                                        <span class="seq-term">15</span>
+                                        <span class="seq-term">21</span>
+                                        <span class="seq-term">28</span>
+                                        <span class="seq-term">36</span>
+                                    </div>
+                                    <p class="seq-note">Rule: n(n+1)/2</p>
+                                </div>
+
+                                <div class="special-seq-card">
+                                    <div class="seq-header">
+                                        <h5>🎲 Powers of 2</h5>
+                                    </div>
+                                    <p>Each term is double the previous</p>
+                                    <div class="seq-display-inline">
+                                        <span class="seq-term">2</span>
+                                        <span class="seq-term">4</span>
+                                        <span class="seq-term">8</span>
+                                        <span class="seq-term">16</span>
+                                        <span class="seq-term">32</span>
+                                        <span class="seq-term">64</span>
+                                        <span class="seq-term">128</span>
+                                        <span class="seq-term">256</span>
+                                    </div>
+                                    <p class="seq-note">Rule: 2ⁿ</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 5: Quadratic Sequences -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>5. Quadratic Sequences (Higher)</h3>
+                            <span class="module-time">~6 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Quadratic sequences have a <strong>second difference</strong> that is constant. The nth term contains an n² term.</p>
+
+                            <div class="formula-block">
+                                <div class="formula-large">nth term = an² + bn + c</div>
+                                <div class="formula-description">The second difference ÷ 2 = coefficient of n²</div>
+                            </div>
+
+                            <div class="equation-builder">
+                                <h4>Example: 2, 5, 10, 17, 26, ...</h4>
+                                <div class="equation-step">
+                                    <span class="step-label">Sequence:</span>
+                                    <div class="equation">2, 5, 10, 17, 26</div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">1st difference:</span>
+                                    <div class="equation">+3, +5, +7, +9</div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">2nd difference:</span>
+                                    <div class="equation">+2, +2, +2 (constant!)</div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Formula:</span>
+                                    <div class="equation">Coefficient of n² = 2 ÷ 2 = <span class="highlight">1</span></div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Find rest:</span>
+                                    <div class="equation">n² gives: 1, 4, 9, 16, 25</div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Compare:</span>
+                                    <div class="equation">Original: 2, 5, 10, 17, 26</div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Adjust:</span>
+                                    <div class="equation">Difference: +1, +1, +1, +1, +1</div>
+                                </div>
+                                <div class="equation-step">
+                                    <span class="step-label">Answer:</span>
+                                    <div class="equation"><span class="highlight">nth term = n² + 1</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quiz Section -->
+                <div class="quiz-section card">
+                    <h2>Topic Quiz: Sequences</h2>
+                    <div id="quiz-container">
+                        <div class="quiz-start">
+                            <p>Test your understanding with these practice questions!</p>
+                            <button class="btn btn-primary" onclick="sequencesApp.startQuiz()">Start Quiz</button>
+                        </div>
+                        <div class="quiz-active" id="quiz-active" style="display:none;"></div>
+                        <div class="quiz-results" id="quiz-results" style="display:none;"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../src/js/sequences.js"></script>
+    <script src="../src/js/main.js"></script>
+</body>
+</html>

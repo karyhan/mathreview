@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angles - Cambridge Math Reviewer</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="stylesheet" href="../src/css/topic-detail.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                    </svg>
+                    <span>Math Reviewer</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M11 19l-7-7 7-7M18 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+            </div>
+            <nav class="nav">
+                <a class="nav-item" href="../index.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-item" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    <span>Topics</span>
+                </a>
+                <a class="nav-item" href="../quiz.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>Quiz</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="topic-detail-header">
+                <a class="back-btn" href="../topics.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 19l-7-7 7-7"/>
+                    </svg>
+                    Back to Topics
+                </a>
+                <div class="topic-breadcrumb">
+                    <a href="../topics.html" class="category">Geometry</a>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                    <span>Angles</span>
+                </div>
+            </div>
+
+            <div class="topic-detail-content">
+                <div class="topic-overview-card card">
+                    <h1>Angles</h1>
+                    <div class="topic-meta">
+                        <span class="topic-level foundation">Foundation</span>
+                    </div>
+                    <p class="description">Master angle properties and calculations. Learn about angle facts, parallel lines, polygons, and circle theorems to solve geometric problems confidently.</p>
+                </div>
+
+                <div class="learning-modules">
+                    <!-- Module 1: Angle Basics -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>1. Types of Angles</h3>
+                            <span class="module-time">~5 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Angles are measured in <strong>degrees (°)</strong> and represent the amount of turn between two lines.</p>
+
+                            <div class="angle-types-display">
+                                <div class="angle-type">
+                                    <svg class="angle-visual" viewBox="0 0 100 100">
+                                        <line x1="50" y1="50" x2="90" y2="50" stroke="#007AFF" stroke-width="3"/>
+                                        <line x1="50" y1="50" x2="75" y2="35" stroke="#007AFF" stroke-width="3"/>
+                                        <text x="60" y="45" font-size="12" fill="#007AFF">25°</text>
+                                    </svg>
+                                    <span class="angle-name">Acute</span>
+                                    <span class="angle-desc">0° &lt; angle &lt; 90°</span>
+                                </div>
+                                <div class="angle-type">
+                                    <svg class="angle-visual" viewBox="0 0 100 100">
+                                        <line x1="20" y1="70" x2="80" y2="30" stroke="#34C759" stroke-width="3"/>
+                                        <line x1="80" y1="70" x2="80" y2="30" stroke="#34C759" stroke-width="3"/>
+                                        <path d="M 65 48 Q 72 45 75 50" fill="none" stroke="#34C759" stroke-width="2"/>
+                                        <text x="62" y="55" font-size="10" fill="#34C759">90°</text>
+                                    </svg>
+                                    <span class="angle-name">Right</span>
+                                    <span class="angle-desc">Exactly 90°</span>
+                                </div>
+                                <div class="angle-type">
+                                    <svg class="angle-visual" viewBox="0 0 100 100">
+                                        <line x1="20" y1="70" x2="90" y2="70" stroke="#FF9500" stroke-width="3"/>
+                                        <line x1="20" y1="70" x2="80" y2="20" stroke="#FF9500" stroke-width="3"/>
+                                        <path d="M 40 55 Q 55 50 55 65" fill="none" stroke="#FF9500" stroke-width="2"/>
+                                        <text x="45" y="60" font-size="10" fill="#FF9500">135°</text>
+                                    </svg>
+                                    <span class="angle-name">Obtuse</span>
+                                    <span class="angle-desc">90° &lt; angle &lt; 180°</span>
+                                </div>
+                                <div class="angle-type">
+                                    <svg class="angle-visual" viewBox="0 0 100 100">
+                                        <line x1="30" y1="50" x2="70" y2="50" stroke="#FF3B30" stroke-width="3"/>
+                                        <line x1="30" y1="50" x2="30" y2="20" stroke="#FF3B30" stroke-width="3"/>
+                                        <line x1="30" y1="50" x2="70" y2="20" stroke="#FF3B30" stroke-width="3" stroke-dasharray="5,3"/>
+                                    </svg>
+                                    <span class="angle-name">Reflex</span>
+                                    <span class="angle-desc">180° &lt; angle &lt; 360°</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 2: Angle Facts -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>2. Basic Angle Facts</h3>
+                            <span class="module-time">~6 min</span>
+                        </div>
+                        <div class="module-content">
+                            <div class="rules-section">
+                                <h4>Essential Angle Facts:</h4>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">📐</span>
+                                        <h5>Straight Line</h5>
+                                    </div>
+                                    <p>Angles on a straight line add up to <strong>180°</strong></p>
+                                    <div class="rule-example">
+                                        <span class="math">a + b + c = 180°</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">🔄</span>
+                                        <h5>Full Turn</h5>
+                                    </div>
+                                    <p>Angles around a point add up to <strong>360°</strong></p>
+                                    <div class="rule-example">
+                                        <span class="math">a + b + c + d = 360°</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">✖️</span>
+                                        <h5>Vertically Opposite</h5>
+                                    </div>
+                                    <p>Vertically opposite angles are <strong>equal</strong></p>
+                                    <div class="rule-example">
+                                        <span class="math">a = c, b = d</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="interactive-practice">
+                                <h4>Interactive Practice:</h4>
+                                <div class="angle-interactive">
+                                    <div class="angle-problem">
+                                        <svg class="angle-diagram" viewBox="0 0 200 100">
+                                            <line x1="20" y1="80" x2="180" y2="80" stroke="#333" stroke-width="3"/>
+                                            <line x1="100" y1="80" x2="60" y2="20" stroke="#007AFF" stroke-width="3"/>
+                                            <line x1="100" y1="80" x2="150" y2="30" stroke="#FF9500" stroke-width="3"/>
+                                            <text x="70" y="55" fill="#007AFF" font-size="14">52°</text>
+                                            <text x="120" y="60" fill="#FF9500" font-size="14">?</text>
+                                        </svg>
+                                        <p>Find the missing angle (angles on a straight line)</p>
+                                        <div class="answer-section">
+                                            <input type="number" id="angle1-answer" placeholder="°">
+                                            <button class="btn btn-primary" onclick="anglesApp.checkAngle1()">Check</button>
+                                            <span class="answer-feedback" id="angle1-feedback"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 3: Parallel Lines -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>3. Angles with Parallel Lines</h3>
+                            <span class="module-time">~7 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">When a line crosses parallel lines, special angle relationships are created.</p>
+
+                            <div class="parallel-lines-visual">
+                                <svg viewBox="0 0 300 150" class="parallel-diagram">
+                                    <defs>
+                                        <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                                            <polygon points="0 0, 10 3, 0 6" fill="#666"/>
+                                        </marker>
+                                    </defs>
+                                    <line x1="50" y1="30" x2="250" y2="30" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                                    <line x1="50" y1="70" x2="250" y2="70" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                                    <line x1="150" y1="10" x2="150" y2="140" stroke="#007AFF" stroke-width="3"/>
+
+                                    <!-- Angles -->
+                                    <text x="100" y="25" fill="#FF3B30" font-size="12">a</text>
+                                    <text x="160" y="25" fill="#34C759" font-size="12">b</text>
+                                    <text x="100" y="65" fill="#FF9500" font-size="12">c</text>
+                                    <text x="160" y="65" fill="#5856D6" font-size="12">d</text>
+                                    <text x="100" y="90" fill="#5856D6" font-size="12">e</text>
+                                    <text x="160" y="90" fill="#FF9500" font-size="12">f</text>
+                                    <text x="100" y="125" fill="#34C759" font-size="12">g</text>
+                                    <text x="160" y="125" fill="#FF3B30" font-size="12">h</text>
+                                </svg>
+                            </div>
+
+                            <div class="rules-grid">
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">⚡</span>
+                                        <h5>Corresponding</h5>
+                                    </div>
+                                    <p>Angles in the same position (F-shape)</p>
+                                    <div class="rule-example">
+                                        <span class="math">a = e, b = f, c = g, d = h</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">🔄</span>
+                                        <h5>Alternate</h5>
+                                    </div>
+                                    <p>Angles on opposite sides of the transversal (Z-shape)</p>
+                                    <div class="rule-example">
+                                        <span class="math">c = f, d = e</span>
+                                    </div>
+                                </div>
+                                <div class="rule-card">
+                                    <div class="rule-header">
+                                        <span class="rule-icon">📐</span>
+                                        <h5>Co-interior</h5>
+                                    </div>
+                                    <p>Angles on the same side, add to 180° (C-shape)</p>
+                                    <div class="rule-example">
+                                        <span class="math">c + e = 180°, d + f = 180°</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 4: Polygons -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>4. Angles in Polygons</h3>
+                            <span class="module-time">~6 min</span>
+                        </div>
+                        <div class="module-content">
+                            <div class="formula-block">
+                                <div class="formula-large">Sum of Interior Angles = (n - 2) × 180°</div>
+                                <div class="formula-description">where n = number of sides</div>
+                            </div>
+
+                            <div class="polygon-calculator">
+                                <h4>Calculate Angle Sum:</h4>
+                                <div class="calc-inputs">
+                                    <label>Number of sides (n): <input type="number" id="poly-sides" value="5" min="3" max="12"></label>
+                                    <button class="btn btn-primary" onclick="anglesApp.calculatePolygon()">Calculate</button>
+                                </div>
+                                <div class="calc-result" id="poly-result"></div>
+                            </div>
+
+                            <div class="formula-block">
+                                <h4>Regular Polygons:</h4>
+                                <div class="formula-large">Each Interior Angle = (n - 2) × 180° ÷ n</div>
+                                <div class="formula-description">For regular polygons (all angles equal)</div>
+                            </div>
+
+                            <div class="common-polygons">
+                                <h4>Common Polygons:</h4>
+                                <div class="polygon-grid">
+                                    <div class="polygon-item">
+                                        <svg viewBox="0 0 60 60">
+                                            <polygon points="30,5 55,25 45,55 15,55 5,25" fill="none" stroke="#007AFF" stroke-width="2"/>
+                                        </svg>
+                                        <span>Pentagon (5 sides)</span>
+                                        <span>Sum = 540°</span>
+                                    </div>
+                                    <div class="polygon-item">
+                                        <svg viewBox="0 0 60 60">
+                                            <polygon points="30,5 52,20 52,45 30,55 8,45 8,20" fill="none" stroke="#34C759" stroke-width="2"/>
+                                        </svg>
+                                        <span>Hexagon (6 sides)</span>
+                                        <span>Sum = 720°</span>
+                                    </div>
+                                    <div class="polygon-item">
+                                        <svg viewBox="0 0 60 60">
+                                            <polygon points="30,5 50,15 55,35 40,50 20,50 5,35 10,15" fill="none" stroke="#FF9500" stroke-width="2"/>
+                                        </svg>
+                                        <span>Octagon (8 sides)</span>
+                                        <span>Sum = 1080°</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 5: Circle Theorems -->
+                    <div class="learning-module card">
+                        <div class="module-header">
+                            <h3>5. Circle Theorems</h3>
+                            <span class="module-time">~8 min</span>
+                        </div>
+                        <div class="module-content">
+                            <p class="intro-text">Circle theorems help find angles in circles. These are typically <strong>Higher Tier</strong> topics.</p>
+
+                            <div class="circle-theorems">
+                                <div class="theorem-card">
+                                    <div class="theorem-header">
+                                        <h5>Theorem 1: Angle at Centre</h5>
+                                    </div>
+                                    <svg viewBox="0 0 150 120" class="theorem-diagram">
+                                        <circle cx="75" cy="60" r="45" fill="none" stroke="#333" stroke-width="2"/>
+                                        <line x1="75" y1="60" x2="75" y2="15" stroke="#007AFF" stroke-width="2"/>
+                                        <line x1="75" y1="60" x2="30" y2="90" stroke="#007AFF" stroke-width="2"/>
+                                        <line x1="75" y1="60" x2="120" y2="90" stroke="#FF3B30" stroke-width="2"/>
+                                        <circle cx="75" cy="60" r="3" fill="#333"/>
+                                        <text x="60" y="35" fill="#007AFF" font-size="11">2x</text>
+                                        <text x="90" y="85" fill="#FF3B30" font-size="11">x</text>
+                                    </svg>
+                                    <p><strong>Angle at centre = 2 × angle at circumference</strong></p>
+                                </div>
+
+                                <div class="theorem-card">
+                                    <div class="theorem-header">
+                                        <h5>Theorem 2: Angle in Semicircle</h5>
+                                    </div>
+                                    <svg viewBox="0 0 150 100" class="theorem-diagram">
+                                        <circle cx="75" cy="50" r="40" fill="none" stroke="#333" stroke-width="2"/>
+                                        <line x1="35" y1="50" x2="115" y2="50" stroke="#007AFF" stroke-width="2"/>
+                                        <line x1="35" y1="50" x2="75" y2="10" stroke="#FF9500" stroke-width="2"/>
+                                        <line x1="115" y1="50" x2="75" y2="10" stroke="#FF9500" stroke-width="2"/>
+                                        <text x="70" y="30" fill="#FF9500" font-size="11">90°</text>
+                                    </svg>
+                                    <p><strong>Angle in a semicircle = 90°</strong></p>
+                                </div>
+
+                                <div class="theorem-card">
+                                    <div class="theorem-header">
+                                        <h5>Theorem 3: Cyclic Quadrilateral</h5>
+                                    </div>
+                                    <svg viewBox="0 0 150 120" class="theorem-diagram">
+                                        <circle cx="75" cy="60" r="40" fill="none" stroke="#333" stroke-width="2"/>
+                                        <polygon points="75,20 115,60 75,100 35,60" fill="none" stroke="#007AFF" stroke-width="2"/>
+                                        <circle cx="35" cy="60" r="3" fill="#007AFF"/>
+                                        <circle cx="75" cy="20" r="3" fill="#34C759"/>
+                                        <circle cx="115" cy="60" r="3" fill="#007AFF"/>
+                                        <circle cx="75" cy="100" r="3" fill="#34C759"/>
+                                        <text x="50" y="50" fill="#007AFF" font-size="11">a</text>
+                                        <text x="95" y="50" fill="#007AFF" font-size="11">c</text>
+                                        <text x="50" y="85" fill="#34C759" font-size="11">b</text>
+                                        <text x="95" y="85" fill="#34C759" font-size="11">d</text>
+                                    </svg>
+                                    <p><strong>Opposite angles add to 180°: a + c = 180°, b + d = 180°</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quiz Section -->
+                <div class="quiz-section card">
+                    <h2>Topic Quiz: Angles</h2>
+                    <div id="quiz-container">
+                        <div class="quiz-start">
+                            <p>Test your understanding with these practice questions!</p>
+                            <button class="btn btn-primary" onclick="anglesApp.startQuiz()">Start Quiz</button>
+                        </div>
+                        <div class="quiz-active" id="quiz-active" style="display:none;"></div>
+                        <div class="quiz-results" id="quiz-results" style="display:none;"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../src/js/angles.js"></script>
+    <script src="../src/js/main.js"></script>
+</body>
+</html>

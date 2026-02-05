@@ -1,0 +1,323 @@
+{
+  "flashcards": [
+    {
+      "id": "fc-001",
+      "topicId": "fractions",
+      "category": "number",
+      "level": "foundation",
+      "front": "How do you multiply fractions?",
+      "back": "Multiply the numerators together and multiply the denominators together.\n\nExample: 2/3 × 4/5 = 8/15\n\nTip: Simplify before multiplying if possible!"
+    },
+    {
+      "id": "fc-002",
+      "topicId": "fractions",
+      "category": "number",
+      "level": "foundation",
+      "front": "How do you divide fractions?",
+      "back": "Keep, Change, Flip (KCF):\n• KEEP the first fraction\n• CHANGE ÷ to ×\n• FLIP the second fraction\n\nThen multiply!\n\nExample: 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12 = 5/6"
+    },
+    {
+      "id": "fc-003",
+      "topicId": "integers",
+      "category": "number",
+      "level": "foundation",
+      "front": "Rules for multiplying and dividing negative numbers",
+      "back": "• Same signs = Positive (+)\n  (+) × (+) = +\n  (−) × (−) = +\n\n• Different signs = Negative (−)\n  (+) × (−) = −\n  (−) × (+) = −"
+    },
+    {
+      "id": "fc-004",
+      "topicId": "equations",
+      "category": "algebra",
+      "level": "foundation",
+      "front": "Golden rule for solving equations",
+      "back": "Do the same to BOTH sides!\n\n• Whatever you do to one side, do to the other\n• Aim to isolate the variable\n• Work backwards through BIDMAS"
+    },
+    {
+      "id": "fc-005",
+      "topicId": "shapes",
+      "category": "geometry",
+      "level": "foundation",
+      "front": "What is Pythagoras' Theorem?",
+      "back": "In a right-angled triangle:\n\na² + b² = c²\n\nWhere c is the hypotenuse (longest side)\n\nUsed to find missing side lengths in right-angled triangles"
+    },
+    {
+      "id": "fc-006",
+      "topicId": "powers",
+      "category": "number",
+      "level": "higher",
+      "front": "Index Laws (Power Rules)",
+      "back": "• Multiplying: a^m × a^n = a^(m+n)\n• Dividing: a^m ÷ a^n = a^(m−n)\n• Power of power: (a^m)^n = a^(mn)\n• Negative: a^(-n) = 1/a^n\n• Zero: a^0 = 1"
+    },
+    {
+      "id": "fc-007",
+      "topicId": "angles",
+      "category": "geometry",
+      "level": "foundation",
+      "front": "Angles in parallel lines",
+      "back": "• Corresponding angles (F-shape) = EQUAL\n• Alternate angles (Z-shape) = EQUAL\n• Co-interior angles (C-shape) = SUM TO 180°\n• Vertically opposite = EQUAL"
+    },
+    {
+      "id": "fc-008",
+      "topicId": "probability",
+      "category": "statistics",
+      "level": "foundation",
+      "front": "Basic probability formula",
+      "back": "Probability = Number of successful outcomes ÷ Total number of possible outcomes\n\nP(event) = n(successful) / n(total)\n\nProbabilities range from 0 (impossible) to 1 (certain)"
+    },
+    {
+      "id": "fc-009",
+      "topicId": "differentiation",
+      "category": "calculus",
+      "level": "advanced",
+      "front": "Basic differentiation rule",
+      "back": "For y = ax^n:\n\ndy/dx = anx^(n-1)\n\nExample: y = 5x³\n\ndy/dx = 15x²"
+    },
+    {
+      "id": "fc-010",
+      "topicId": "sequences",
+      "category": "algebra",
+      "level": "higher",
+      "front": "Arithmetic vs Geometric Sequences",
+      "back": "Arithmetic: Add/subtract same value\n• nth term: dn + c (d = common difference)\n\nGeometric: Multiply/divide by same value\n• nth term: ar^(n-1)\n  (a = first term, r = common ratio)"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "form-001",
+      "name": "Area of 2D Shapes",
+      "category": "geometry",
+      "level": "foundation",
+      "formulas": [
+        {"name": "Rectangle", "formula": "A = l × w", "notes": "l = length, w = width"},
+        {"name": "Square", "formula": "A = s²", "notes": "s = side length"},
+        {"name": "Triangle", "formula": "A = ½ × b × h", "notes": "b = base, h = perpendicular height"},
+        {"name": "Parallelogram", "formula": "A = b × h", "notes": "b = base, h = perpendicular height"},
+        {"name": "Trapezium", "formula": "A = ½(a + b) × h", "notes": "a, b = parallel sides, h = height"},
+        {"name": "Circle", "formula": "A = πr²", "notes": "r = radius"}
+      ]
+    },
+    {
+      "id": "form-002",
+      "name": "Circumference",
+      "category": "geometry",
+      "level": "foundation",
+      "formulas": [
+        {"name": "Circle (radius)", "formula": "C = 2πr", "notes": "r = radius"},
+        {"name": "Circle (diameter)", "formula": "C = πd", "notes": "d = diameter"},
+        {"name": "Arc length", "formula": "Arc = (θ/360) × πd", "notes": "θ = angle of sector"}
+      ]
+    },
+    {
+      "id": "form-003",
+      "name": "Volume of 3D Shapes",
+      "category": "geometry",
+      "level": "foundation",
+      "formulas": [
+        {"name": "Cuboid", "formula": "V = l × w × h", "notes": "length, width, height"},
+        {"name": "Cube", "formula": "V = s³", "notes": "s = side length"},
+        {"name": "Cylinder", "formula": "V = πr²h", "notes": "r = radius, h = height"},
+        {"name": "Sphere", "formula": "V = ⁴⁄₃πr³", "notes": "r = radius"},
+        {"name": "Cone", "formula": "V = ⅓πr²h", "notes": "r = radius, h = height"},
+        {"name": "Pyramid", "formula": "V = ⅓ × area of base × h", "notes": "h = perpendicular height"}
+      ]
+    },
+    {
+      "id": "form-004",
+      "name": "Surface Area",
+      "category": "geometry",
+      "level": "higher",
+      "formulas": [
+        {"name": "Sphere", "formula": "SA = 4πr²", "notes": "r = radius"},
+        {"name": "Cylinder", "formula": "SA = 2πr² + 2πrh", "notes": "r = radius, h = height"},
+        {"name": "Cone", "formula": "SA = πr² + πrl", "notes": "r = radius, l = slant height"},
+        {"name": "Cube", "formula": "SA = 6s²", "notes": "s = side length"}
+      ]
+    },
+    {
+      "id": "form-005",
+      "name": "Speed, Distance, Time",
+      "category": "number",
+      "level": "foundation",
+      "formulas": [
+        {"name": "Speed", "formula": "S = D ÷ T", "notes": "Distance ÷ Time"},
+        {"name": "Distance", "formula": "D = S × T", "notes": "Speed × Time"},
+        {"name": "Time", "formula": "T = D ÷ S", "notes": "Distance ÷ Speed"}
+      ]
+    },
+    {
+      "id": "form-006",
+      "name": "Quadratic Formula",
+      "category": "algebra",
+      "level": "higher",
+      "formulas": [
+        {"name": "Quadratic Formula", "formula": "x = (-b ± √(b²-4ac)) / 2a", "notes": "For ax² + bx + c = 0"}
+      ]
+    },
+    {
+      "id": "form-007",
+      "name": "Statistics Formulas",
+      "category": "statistics",
+      "level": "foundation",
+      "formulas": [
+        {"name": "Mean", "formula": "x̄ = Σx / n", "notes": "Sum of values ÷ number of values"},
+        {"name": "Range", "formula": "Range = max - min", "notes": "Difference between largest and smallest"},
+        {"name": "Relative Frequency", "formula": "RF = frequency / total", "notes": "Experimental probability"}
+      ]
+    },
+    {
+      "id": "form-008",
+      "name": "Calculus",
+      "category": "calculus",
+      "level": "advanced",
+      "formulas": [
+        {"name": "Power Rule (diff)", "formula": "d/dx(ax^n) = anx^(n-1)", "notes": ""},
+        {"name": "Area under curve", "formula": "∫y dx", "notes": "Definite integral gives area"},
+        {"name": "Trapezium Rule", "formula": "½h(y₀ + 2(y₁+...+yₙ₋₁) + yₙ)", "notes": "Approximate integration"}
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "id": "mn-001",
+      "title": "BIDMAS - Order of Operations",
+      "category": "number",
+      "mnemonic": "BIDMAS",
+      "expansion": "B - Brackets\nI - Indices (powers/roots)\nD - Division\nM - Multiplication\nA - Addition\nS - Subtraction",
+      "example": "3 + 4 × 2 = 3 + 8 = 11 (multiply before add)"
+    },
+    {
+      "id": "mn-002",
+      "title": "SOHCAHTOA - Trigonometry",
+      "category": "geometry",
+      "mnemonic": "SOHCAHTOA",
+      "expansion": "SOH: sin(x) = Opposite / Hypotenuse\nCAH: cos(x) = Adjacent / Hypotenuse\nTOA: tan(x) = Opposite / Adjacent",
+      "example": "In a right triangle, to find an angle or side length"
+    },
+    {
+      "id": "mn-003",
+      "title": "KCF - Dividing Fractions",
+      "category": "number",
+      "mnemonic": "KCF",
+      "expansion": "K - Keep the first fraction\nC - Change to multiplication\nF - Flip the second fraction",
+      "example": "2/3 ÷ 4/5 = 2/3 × 5/4"
+    },
+    {
+      "id": "mn-004",
+      "title": "Formula for Speed, Distance, Time",
+      "category": "number",
+      "mnemonic": "SIDOT Triangle",
+      "expansion": "Cover the quantity you want to find:\n\n    D\n  S   T\n\nS = D/T, D = S×T, T = D/S",
+      "example": "Cover S to see D/T (speed = distance ÷ time)"
+    },
+    {
+      "id": "mn-005",
+      "title": "Circle Parts",
+      "category": "geometry",
+      "mnemonic": "PIES",
+      "expansion": "P - Perimeter (Circumference)\nI - Is\nE - Easy\nS - Stuff\n\nC = πd (easy to remember: PIES -> π)",
+      "example": "Circumference = π × diameter"
+    },
+    {
+      "id": "mn-006",
+      "title": "Mean, Median, Mode",
+      "category": "statistics",
+      "mnemonic": "MMM MMM",
+      "expansion": "MMM - Mean, Median, Mode\n\nHey diddle diddle,\nThe median's the middle,\nYou add and divide for the mean,\nThe mode is the one you see the most,\nAnd the range is in between.",
+      "example": "Use this rhyme to remember averages and range"
+    },
+    {
+      "id": "mn-007",
+      "title": "Angle Facts",
+      "category": "geometry",
+      "mnemonic": "FACT",
+      "expansion": "F - Full turn = 360°\nA - Around point = 360°\nC - Circle = 360°\nT - Triangle = 180°\n\nAlso remember:\n• Straight line = 180°\n• Right angle = 90°",
+      "example": "Sum of angles in a triangle is always 180°"
+    },
+    {
+      "id": "mn-008",
+      "title": "Percentage Conversions",
+      "category": "number",
+      "mnemonic": "Decimal Slide",
+      "expansion": "To convert % to decimal:\n← slide 2 places left\n\nTo convert decimal to %:\n→ slide 2 places right\n\nExamples:\n25% → 0.25\n0.7 → 70%",
+      "example": "Divide by 100 for % → decimal"
+    },
+    {
+      "id": "mn-009",
+      "title": "Parallel Line Angles",
+      "category": "geometry",
+      "mnemonic": "F Z C",
+      "expansion": "F - Corresponding angles (F-shape)\nZ - Alternate angles (Z-shape)\nC - Co-interior (C-shape) - add to 180°\n\nF and Z angles are EQUAL",
+      "example": "When a transversal crosses parallel lines"
+    },
+    {
+      "id": "mn-010",
+      "title": "Circles - Area vs Circumference",
+      "category": "geometry",
+      "mnemonic": "Two Rs",
+      "expansion": "Circumference has ONE r: 2πr or πd\nArea has TWO rs (squared): πr²",
+      "example": "C = 2πr (linear), A = πr² (squared)"
+    }
+  ],
+  "tips": [
+    {
+      "id": "tip-001",
+      "category": "algebra",
+      "title": "Always check your answers",
+      "content": "Substitute your answer back into the original equation to verify it works."
+    },
+    {
+      "id": "tip-002",
+      "category": "number",
+      "title": "Estimate before calculating",
+      "content": "Round numbers to do a quick mental check. If 23 × 47, estimate 25 × 50 = 1250, so answer should be near 1200."
+    },
+    {
+      "id": "tip-003",
+      "category": "geometry",
+      "title": "Draw diagrams",
+      "content": "Always draw a clear, labelled diagram for geometry problems. Mark what you know and what you need to find."
+    },
+    {
+      "id": "tip-004",
+      "category": "algebra",
+      "title": "Show all working",
+      "content": "Write down each step. You get marks for method even if final answer is wrong. It also helps you spot mistakes."
+    },
+    {
+      "id": "tip-005",
+      "category": "statistics",
+      "title": "Use tally charts",
+      "content": "When working with frequency data, tally marks help organize and count efficiently."
+    },
+    {
+      "id": "tip-006",
+      "category": "number",
+      "title": "Memorize key values",
+      "content": "Squares up to 15², cubes up to 10³, and prime numbers up to 100. They appear often!"
+    },
+    {
+      "id": "tip-007",
+      "category": "algebra",
+      "title": "Factorising quadratics",
+      "content": "For x² + bx + c, find two numbers that multiply to c and add to b."
+    },
+    {
+      "id": "tip-008",
+      "category": "geometry",
+      "title": "Don't confuse perimeter and area",
+      "content": "Perimeter is the distance AROUND (1D) - add the sides.\nArea is the space INSIDE (2D) - use a formula."
+    },
+    {
+      "id": "tip-009",
+      "category": "calculus",
+      "title": "Differentiation checks",
+      "content": "The derivative gives the gradient. Increasing = positive derivative, Decreasing = negative derivative."
+    },
+    {
+      "id": "tip-010",
+      "category": "exam",
+      "title": "Read the whole question first",
+      "content": "Look at how many marks it's worth. A 4-mark question needs more than a one-line answer!"
+    }
+  ]
+}
